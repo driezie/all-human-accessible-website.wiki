@@ -1,0 +1,1 @@
+Bij de website van Funda had ik door middel van mijn oudere project een verbeterde website kunnen maken. Deze is beter in accessibility en wekt beter op mobiel en computer. 
