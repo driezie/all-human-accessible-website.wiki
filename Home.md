@@ -1,1 +1,10 @@
-[CCA Test](https://github.com/driezie/all-human-accessible-website/wiki/CCA-Test-(ZVC-Veenendaal))
+Welcome to the all-human-accessible-website wiki! Dit project is voor Funda.
+
+Inhoud:
+
+- Analyseren
+- Ontwerpen
+- Bouwen
+- Integreren
+- Testen
+- Review opdrachtgever
